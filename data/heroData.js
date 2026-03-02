@@ -8,5 +8,5 @@ export const home = {
   description:
     "Seeking opportunities to contribute to building scalable web applications, while continuously enhancing technical expertise, adopting modern frameworks, and delivering value to organizational growth.",
   resumeLink:
-    "https://docs.google.com/document/d/1UrvIeJHu4yzyKuMKu4Ek-kXtODYPOVEB/edit?usp=sharing&ouid=107613287742877133094&rtpof=true&sd=true",
+    "https://drive.google.com/file/d/1hqlkV9GQEgE4INcLcDYcOyau2w6MH1OP/view?usp=sharing",
 };
