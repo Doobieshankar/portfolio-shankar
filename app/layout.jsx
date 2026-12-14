@@ -1,25 +1,12 @@
-import { Poppins, Open_Sans } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/components/theme-provider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { StarsBackground } from "@/components/ui/stars-background";
-import { ShootingStars } from "@/components/ui/shooting-stars";
+import Spotlight from "@/components/Spotlight";
 import { Toaster } from "@/components/ui/sonner";
 
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
-  display: "swap",
-});
-
-const openSans = Open_Sans({
-  variable: "--font-open-sans",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  display: "swap",
-});
+const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata = {
   title: "Portfolio - Shankar D | AI Software Engineer",
@@ -73,30 +60,15 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        className={` ${poppins.variable} ${openSans.variable} antialiased relative`}
-      >
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
-          <Navbar />
-          <StarsBackground />
-          <ShootingStars
-            minSpeed={10}
-            maxSpeed={30}
-            minDelay={4200}
-            maxDelay={8700}
-            starWidth={10}
-            starHeight={2}
-          />
-          <div className="mt-6">{children}</div>
-          <Footer />
-        </ThemeProvider>
-        <Toaster />
+    <html lang="en" className="dark">
+      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <div className="aurora" aria-hidden />
+        <div className="grain" aria-hidden />
+        <Spotlight />
+        <Navbar />
+        <main>{children}</main>
+        <Footer />
+        <Toaster theme="dark" />
       </body>
     </html>
   );

@@ -1,29 +1,42 @@
 export const aboutData = {
   name: "Shankar D",
-  objective: `AI software engineer with 1+ year of hands-on development experience: 7 months building AgentFlow (agenticAI) at Gotoz, a multi-agent platform with agent orchestration, RAG, MCP tools, and LLM function calling, plus 8 months as a freelance full-stack developer shipping two live client sites (Django REST Framework + React and Next.js).
-  Ships Python APIs, n8n workflow automation, React UIs, and Docker deployment. Relocating to Bengaluru and seeking a developer role there.`,
+  objective: `AI software engineer with 1+ year of hands-on development experience: 8 months at Gotoz building the multi-agent core of AgentFlow (agenticAI), where an orchestrator chat checks each user's role and routes requests to department agents that use MCP tools and ask each other for data, plus 8 months as a freelance full-stack developer shipping two live client sites. Based in Bengaluru and open to roles in Bengaluru, Mysuru, or remote.`,
 
   experience: [
     {
       title: "Software Engineer",
-      company: "Gotoz, Erode",
-      period: "April 2026 - Present",
-      description:
-        "Built AgentFlow (agenticAI), a multi-agent GenAI platform that turns a plain-language request into a deployable n8n workflow using Python, Flask (140+ API endpoints), LangGraph agent orchestration, Azure OpenAI, and MCP. Designed a 4-stage discover, plan, validate, and deploy pipeline with human-in-the-loop approval, RAG over past workflows with ChromaDB embeddings, and MCP tools with LLM function calling (including QuickBooks).",
+      company: "Gotoz",
+      place: "Erode, Tamil Nadu",
+      period: "Apr 2026 — Present",
+      points: [
+        "Built the multi-agent layer of AgentFlow (agenticAI) on Python, Flask (180+ API endpoints), Azure OpenAI, n8n and MCP.",
+        "Created department agents (sales, customers, payables, finance, inventory, HR), each deployed as an n8n AI agent workflow on our server with its own QuickBooks MCP tools.",
+        "Built the orchestrator chat: it checks the user's role and departments, routes each message to the right agent with Azure OpenAI (confidence threshold plus keyword fallback), and keeps session history.",
+        "Added agent-to-agent communication through an Ask Another Department tool secured with internal service tokens, so an agent can fetch data it cannot reach itself.",
+        "Built role management: super admin, department membership and role-based agent grants decide which agents each user can reach.",
+        "Built the workflow generator that turns a plain-language request into a deployable n8n workflow, using LangGraph and RAG over past workflows in ChromaDB.",
+      ],
+      tech: ["MCP", "Azure OpenAI", "n8n", "QuickBooks", "Python", "Flask", "LangGraph", "ChromaDB", "PostgreSQL", "Docker"],
     },
     {
       title: "Freelance Full-Stack Developer",
-      company: "Freelance",
-      period: "August 2025 - April 2026",
-      description:
-        "Built and shipped Transfinity (transfinity.shop), a fashion e-commerce store with 12 Django REST Framework apps and 110+ API routes, a React + TypeScript frontend, Razorpay payments, Google sign-in, and JWT auth. Designed and deployed Bun & Brownie, a Next.js site with an admin CMS for a Tumkur bakery.",
+      company: "Self-employed",
+      place: "Remote",
+      period: "Aug 2025 — Apr 2026",
+      points: [
+        "Shipped Transfinity (transfinity.shop): 12 Django REST Framework apps and 110+ API routes for cart, wishlist, orders, coupons and reviews, with a React + TypeScript frontend.",
+        "Integrated Razorpay payments, Google sign-in and JWT auth; deployed the frontend on Vercel and the API on Render with Neon PostgreSQL.",
+        "Designed and deployed Bun & Brownie, a Next.js site for a Tumkur bakery with an admin CMS on Neon Postgres and Vercel Blob.",
+      ],
+      tech: ["Django REST Framework", "React", "TypeScript", "Next.js", "PostgreSQL", "Razorpay", "Vercel", "Render"],
     },
     {
       title: "Technical Trainer",
-      company: "CADD Centre, Tiruppur",
-      period: "February 2023 - July 2025",
-      description:
-        "Trained and mentored 30+ students in Python, Java, and data analytics through hands-on projects.",
+      company: "CADD Centre",
+      place: "Tiruppur, Tamil Nadu",
+      period: "Feb 2023 — Jul 2025",
+      points: ["Trained and mentored 30+ students in Python, Java and data analytics through hands-on projects."],
+      tech: ["Python", "Java", "Pandas"],
     },
   ],
 
@@ -50,10 +63,11 @@ export const aboutData = {
 
   skills: {
     "AI / Agentic": [
-      "LLMs",
-      "GenAI",
       "Multi-agent systems",
       "Agent orchestration",
+      "Agent-to-agent communication",
+      "LLMs",
+      "GenAI",
       "LangGraph",
       "LangChain",
       "RAG",
@@ -75,6 +89,7 @@ export const aboutData = {
       "PostgreSQL",
       "SQLAlchemy",
       "JWT",
+      "Role-based access control",
     ],
     "Frontend & Tools": [
       "React",

@@ -1,55 +1,33 @@
-import React from "react";
-import { ModeToggle } from "./ModeToggle";
-import Link from "next/link";
-import { SiPolymerproject } from "@icons-pack/react-simple-icons";
-import { Contact2, HomeIcon, User2 } from "lucide-react";
+const links = [
+  { href: "#about", label: "About" },
+  { href: "#experience", label: "Experience" },
+  { href: "#projects", label: "Projects" },
+  { href: "#skills", label: "Skills" },
+];
 
-const Navbar = () => {
-  return (
-    <header className="fixed top-0 left-0 right-0 z-50">
-      <div className="w-full h-16 flex items-center justify-center ">
-        <nav className="px-8 py-2 rounded-3xl bg-black dark:bg-white">
-          <ul className="flex items-center justify-center gap-5 md:gap-9 font-open-sans font-semibold text-white dark:text-black">
-            <li>
-              <Link href="/" className="flex gap-2">
-                <HomeIcon className="text-2xl" />
-                <span className="border-b-2 hidden md:block border-b-black dark:border-b-white dark:hover:border-b-black hover:border-b-white  transition-all duration-500">
-                  Home
-                </span>
-              </Link>
-            </li>
-            <li>
-              <Link href={"/user/about"} className="flex gap-2">
-                <User2 className="text-2xl" />
-                <span className="border-b-2 hidden md:block border-b-black dark:border-b-white dark:hover:border-b-black hover:border-b-white  transition-all duration-500">
-                  About
-                </span>
-              </Link>
-            </li>
-            <li>
-              <Link href="/user/projects" className="flex gap-2">
-                <SiPolymerproject className="text-2xl" />
-                <span className="border-b-2 hidden md:block border-b-black dark:border-b-white dark:hover:border-b-black hover:border-b-white  transition-all duration-500">
-                  Projects
-                </span>
-              </Link>
-            </li>
-            <li>
-              <Link href="/user/contact" className="flex gap-2">
-                <Contact2 className="text-2xl" />
-                <span className="border-b-2 hidden md:block border-b-black dark:border-b-white dark:hover:border-b-black hover:border-b-white  transition-all duration-500">
-                  Contact
-                </span>
-              </Link>
-            </li>
-            <li>
-              <ModeToggle />
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-  );
-};
+const Navbar = () => (
+  <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/70 backdrop-blur-xl">
+    <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
+      <a href="#top" className="font-mono text-sm font-semibold tracking-tight">
+        <span className="text-accent">~/</span>shankar
+      </a>
+      <ul className="hidden items-center gap-8 text-sm text-muted-foreground md:flex">
+        {links.map((l) => (
+          <li key={l.href}>
+            <a href={l.href} className="transition-colors hover:text-foreground">
+              {l.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a
+        href="#contact"
+        className="rounded-full bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition hover:brightness-110"
+      >
+        Get in touch
+      </a>
+    </nav>
+  </header>
+);
 
 export default Navbar;
