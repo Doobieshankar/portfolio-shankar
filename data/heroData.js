@@ -4,9 +4,7 @@ export const home = {
   intro: "Hi, I'm",
   name: "Shankar D",
   subject: "I'm a ",
-  roles: ["Frontend", "Backend", "Fullstack"],
+  roles: ["Software Engineer", "GenAI Developer", "Full-Stack Developer"],
   description:
-    "Seeking opportunities to contribute to building scalable web applications, while continuously enhancing technical expertise, adopting modern frameworks, and delivering value to organizational growth.",
-  resumeLink:
-    "https://drive.google.com/file/d/1hqlkV9GQEgE4INcLcDYcOyau2w6MH1OP/view?usp=sharing",
+    "AI software engineer building multi-agent GenAI systems with agent orchestration, RAG, MCP tools, and LLM function calling, plus full-stack web apps with Python, React, and Next.js. Based in Bengaluru, open to Bengaluru, Mysuru, and remote roles.",
 };

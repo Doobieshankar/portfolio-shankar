@@ -5,10 +5,6 @@ import { motion } from "framer-motion";
 
 const ThreeUser = React.lazy(() => import("./ThreeUser"));
 
-const AnimatedButton = React.lazy(() =>
-  import("./FramerAnimations/AnimatedButton")
-);
-
 const TypingText = React.lazy(() => import("./FramerAnimations/TypingText"));
 
 const Home = ({ home }) => {
@@ -38,7 +34,6 @@ const Home = ({ home }) => {
           <p className="font-light text-gray-700 dark:text-gray-300">
             {home.description}
           </p>
-          <AnimatedButton text="Resume" href={home.resumeLink} />
         </motion.div>
 
         {/* 3D Model Section */}

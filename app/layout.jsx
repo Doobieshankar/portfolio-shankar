@@ -22,27 +22,30 @@ const openSans = Open_Sans({
 });
 
 export const metadata = {
-  title: "Portfolio - Shankar D | Full Stack Developer",
+  title: "Portfolio - Shankar D | AI Software Engineer",
   description:
-    "Shankar D - Entry-level Full Stack Developer skilled in Django, React / Next.js, REST APIs, MySQL, JavaScript, and Git. Passionate about building scalable web apps and innovative digital solutions.",
+    "Shankar D - AI Software Engineer building multi-agent GenAI systems with LangGraph, RAG, MCP tools, and LLM function calling, plus full-stack apps with Python, Django REST Framework, React, and Next.js.",
   keywords: [
     "Shankar D",
+    "AI Software Engineer",
+    "GenAI",
+    "Multi-Agent Systems",
+    "RAG",
+    "LangGraph",
+    "MCP",
     "Full Stack Developer",
-    "React Developer",
-    "Next.js Portfolio",
-    "Django Developer",
-    "JavaScript",
-    "Frontend",
-    "Backend",
-    "Web Developer",
-    "Tiruppur Developer",
+    "Python",
+    "Django REST Framework",
+    "React",
+    "Next.js",
+    "Bengaluru Developer",
   ],
   authors: [{ name: "Shankar D" }],
   creator: "Shankar D",
   openGraph: {
-    title: "Shankar D | Full Stack Developer Portfolio",
+    title: "Shankar D | AI Software Engineer Portfolio",
     description:
-      "Explore my portfolio showcasing projects in React, Next.js, Django, and more. Let's build scalable and interactive web applications together.",
+      "Explore my work on multi-agent GenAI platforms, RAG, and full-stack apps built with Python, Django, React, and Next.js.",
     url: "https://portfolio-shankar-beryl.vercel.app", // replace with your domain
     siteName: "Shankar Portfolio",
     images: [
@@ -58,9 +61,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shankar D | Full Stack Developer",
+    title: "Shankar D | AI Software Engineer",
     description:
-      "Portfolio of Shankar D, showcasing projects in React, Next.js, Django, and modern web technologies.",
+      "Portfolio of Shankar D, showcasing GenAI, multi-agent systems, and full-stack projects in Python, React, and Next.js.",
     images: ["https://portfolio-shankar-beryl.vercel.app/preview.png"], // same preview image
   },
   icons: {

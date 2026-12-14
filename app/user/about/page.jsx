@@ -93,18 +93,11 @@ const AboutPage = () => {
           >
             <h2 className="text-2xl font-semibold">Skills</h2>
             <ul className="list-disc list-inside mt-2 space-y-1 text-sm md:text-base">
-              <li>
-                <b>Frontend:</b> {aboutData.skills.frontend.join(", ")}
-              </li>
-              <li>
-                <b>Backend:</b> {aboutData.skills.backend.join(", ")}
-              </li>
-              <li>
-                <b>Database:</b> {aboutData.skills.database.join(", ")}
-              </li>
-              <li>
-                <b>Tools:</b> {aboutData.skills.tools.join(", ")}
-              </li>
+              {Object.entries(aboutData.skills).map(([group, list]) => (
+                <li key={group}>
+                  <b>{group}:</b> {list.join(", ")}
+                </li>
+              ))}
             </ul>
           </motion.div>
 
@@ -136,7 +129,7 @@ const AboutPage = () => {
           </div>
 
           <div className="w-full flex justify-center text-2xl md:text-3xl font-bold font-open-sans mb-4">
-            <TypingText words={["India", "Tamil Nadu", "Tiruppur - 641 605"]} />
+            <TypingText words={["India", "Bengaluru", "Open to Remote"]} />
           </div>
         </motion.div>
       </div>

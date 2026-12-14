@@ -59,14 +59,16 @@ const ProjectsPage = () => {
             </div>
 
             {/* Link */}
-            <a
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-blue-600 dark:text-blue-400 underline hover:opacity-80"
-            >
-              View Project <ArrowRight className="inline-block" />
-            </a>
+            {project.link && (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 dark:text-blue-400 underline hover:opacity-80"
+              >
+                View Project <ArrowRight className="inline-block" />
+              </a>
+            )}
           </motion.div>
         ))}
       </div>
